@@ -78,7 +78,7 @@ public class GroundRaycasterNavMesh : MonoBehaviour
         if (player.TryGetComponent(out FirstPersonControllerSlider fps))
             return fps.CurrentMovementMode == MovementMode.Raycast;
 
-        if (player.TryGetComponent(out ThirdPersonControllerSlider tps))
+        if (player.TryGetComponent(out ThirdPersonControllerNavMesh tps))
             return tps.CurrentMovementMode == MovementMode.Raycast;
 
         return true;
